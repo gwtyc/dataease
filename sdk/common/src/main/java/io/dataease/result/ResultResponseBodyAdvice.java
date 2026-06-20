@@ -28,25 +28,6 @@ public class ResultResponseBodyAdvice implements ResponseBodyAdvice<Object> {
 
     @Override
     public Object beforeBodyWrite(Object o, MethodParameter methodParameter, MediaType mediaType, Class<? extends HttpMessageConverter<?>> converterType, ServerHttpRequest serverHttpRequest, ServerHttpResponse serverHttpResponse) {
-        /* 经测试无效，后改为在 XpackShareProxyVO 中手写 isInIframeError() 返回false
-        try {
-            // 强行置为false
-            //ReflectionUtils.invokeMethod(DeReflectUtil.findMethod(o.getClass(), "setInIframeError"), o, false);
-            // 强行置为false - 先取data字段
-            Object data = o;
-            if (o instanceof ResultMessage) {
-                Method getDataMethod = o.getClass().getMethod("getData");
-                data = getDataMethod.invoke(o);
-            }
-            if (data != null) {
-                Method setMethod = DeReflectUtil.findMethod(data.getClass(), "setInIframeError");
-                if (setMethod != null) {
-                    ReflectionUtils.invokeMethod(setMethod, data, false);
-                }
-            }
-        } catch (Exception e) {
-        }
-        */
         // 处理空值
         if (o == null && StringHttpMessageConverter.class.isAssignableFrom(converterType)) {
             return null;

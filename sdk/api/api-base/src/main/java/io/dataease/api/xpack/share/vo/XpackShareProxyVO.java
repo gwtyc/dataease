@@ -39,7 +39,7 @@ public class XpackShareProxyVO implements Serializable {
 
     private TicketValidVO ticketValidVO;
 
-    // 强制返回false，忽略任何setInIframeError(true)的调用
+    // 强制返回false，忽略任何setInIframeError(true)的调用。测试有效，可以嵌入IFrame
     public boolean isInIframeError() {
         return false;
     }
