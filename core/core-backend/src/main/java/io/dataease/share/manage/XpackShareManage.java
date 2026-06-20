@@ -251,7 +251,7 @@ public class XpackShareManage {
             vo.setShareDisable(true);
             return vo;
         }
-        boolean inIframeError = request.isInIframe() && !LicenseUtil.licenseValid();
+        boolean inIframeError = false; //request.isInIframe() && !LicenseUtil.licenseValid();
         if (inIframeError) {
             return new XpackShareProxyVO();
         }

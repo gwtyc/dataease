@@ -31,11 +31,16 @@ public class XpackShareProxyVO implements Serializable {
     private boolean pwdValid;
     @Schema(description = "类型")
     private String type;
-    private boolean inIframeError = true;
+    private boolean inIframeError = false;
 
     private boolean shareDisable = false;
 
     private boolean peRequireValid = true;
 
     private TicketValidVO ticketValidVO;
+
+    // 强制返回false，忽略任何setInIframeError(true)的调用
+    public boolean isInIframeError() {
+        return false;
+    }
 }

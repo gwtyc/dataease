@@ -35,7 +35,7 @@ mybatis:
 logging:
   file:
     path: /opt/dataease2.0/logs/dataease
-# sql日志生产环境注释掉
+# sql鏃ュ織鐢熶骇鐜娉ㄩ噴鎺?
 #mybatis-plus:
 #  configuration:
 #    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
@@ -53,7 +53,7 @@ dataease:
     domain: http://127.0.0.1:9180
     key: edd1c9f034335f136f87ad84b625c8f1
 
-# springdoc-openapi项目配置
+# springdoc-openapi椤圭洰閰嶇疆
 springdoc:
   swagger-ui:
     path: /swagger-ui.html
@@ -61,7 +61,7 @@ springdoc:
     #operations-sorter: alpha
   api-docs:
     path: /v3/api-docs
-# knife4j的增强配置，不需要增强可以不配
+# knife4j鐨勫寮洪厤缃紝涓嶉渶瑕佸寮哄彲浠ヤ笉閰?
 knife4j:
   enable: true
   setting:
